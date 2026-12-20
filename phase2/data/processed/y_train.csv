@@ -1,0 +1,289 @@
+technology_stack,suitability_score,technology_stack_id
+Django + PostgreSQL,67.77,0
+Django + PostgreSQL,77.64,0
+Django + PostgreSQL,74.15,0
+MEAN Stack,67.17,2
+Java Spring Boot + MySQL,60.87,1
+Django + PostgreSQL,78.05,0
+Python Flask + PostgreSQL,64.96,4
+Django + PostgreSQL,75.5,0
+React + Node.js + MongoDB,62.5,5
+Java Spring Boot + MySQL,65.7,1
+Django + PostgreSQL,56.62,0
+React + Node.js + MongoDB,60.72,5
+Python Flask + PostgreSQL,60.27,4
+Django + PostgreSQL,68.18,0
+Python Flask + PostgreSQL,77.4,4
+MERN Stack,58.75,3
+Python Flask + PostgreSQL,55.8,4
+Java Spring Boot + MySQL,75.85,1
+Django + PostgreSQL,77.58,0
+React + Node.js + MongoDB,68.67,5
+Django + PostgreSQL,69.32,0
+Django + PostgreSQL,65.58,0
+Django + PostgreSQL,72.14,0
+MERN Stack,73.97,3
+React + Node.js + MongoDB,67.51,5
+MEAN Stack,59.2,2
+MERN Stack,65.19,3
+MERN Stack,63.92,3
+Java Spring Boot + MySQL,69.51,1
+Django + PostgreSQL,83.0,0
+MERN Stack,61.01,3
+MERN Stack,69.09,3
+React + Node.js + MongoDB,80.53,5
+Django + PostgreSQL,72.39,0
+MEAN Stack,73.5,2
+React + Node.js + MongoDB,65.85,5
+MEAN Stack,74.8,2
+Django + PostgreSQL,75.08,0
+Django + PostgreSQL,77.63,0
+React + Node.js + MongoDB,81.37,5
+MERN Stack,69.71,3
+Django + PostgreSQL,74.49,0
+Java Spring Boot + MySQL,74.16,1
+Django + PostgreSQL,59.59,0
+Django + PostgreSQL,75.43,0
+MERN Stack,64.63,3
+React + Node.js + MongoDB,71.05,5
+MERN Stack,69.89,3
+Java Spring Boot + MySQL,58.96,1
+MEAN Stack,65.05,2
+Django + PostgreSQL,72.04,0
+Django + PostgreSQL,66.54,0
+MERN Stack,70.76,3
+MERN Stack,74.08,3
+React + Node.js + MongoDB,70.61,5
+Python Flask + PostgreSQL,67.04,4
+React + Node.js + MongoDB,71.62,5
+Django + PostgreSQL,63.34,0
+Java Spring Boot + MySQL,65.88,1
+Django + PostgreSQL,60.82,0
+Django + PostgreSQL,67.61,0
+Django + PostgreSQL,63.91,0
+Django + PostgreSQL,64.96,0
+MEAN Stack,74.61,2
+Python Flask + PostgreSQL,70.27,4
+React + Node.js + MongoDB,68.04,5
+Django + PostgreSQL,61.6,0
+React + Node.js + MongoDB,60.68,5
+Java Spring Boot + MySQL,68.04,1
+Django + PostgreSQL,72.06,0
+Java Spring Boot + MySQL,72.28,1
+React + Node.js + MongoDB,66.64,5
+React + Node.js + MongoDB,63.06,5
+Django + PostgreSQL,68.07,0
+MERN Stack,81.71,3
+Java Spring Boot + MySQL,65.97,1
+Java Spring Boot + MySQL,63.27,1
+Django + PostgreSQL,78.62,0
+Django + PostgreSQL,65.07,0
+Python Flask + PostgreSQL,58.52,4
+Python Flask + PostgreSQL,64.85,4
+Django + PostgreSQL,67.74,0
+Django + PostgreSQL,74.04,0
+Java Spring Boot + MySQL,73.31,1
+Python Flask + PostgreSQL,66.31,4
+Python Flask + PostgreSQL,70.89,4
+Java Spring Boot + MySQL,71.79,1
+MEAN Stack,68.57,2
+Django + PostgreSQL,56.8,0
+Java Spring Boot + MySQL,65.75,1
+Django + PostgreSQL,70.78,0
+Java Spring Boot + MySQL,66.06,1
+MEAN Stack,80.22,2
+MERN Stack,46.81,3
+MERN Stack,70.06,3
+Django + PostgreSQL,78.26,0
+MERN Stack,71.74,3
+MERN Stack,69.32,3
+MERN Stack,67.69,3
+MERN Stack,58.33,3
+MEAN Stack,63.69,2
+Django + PostgreSQL,66.59,0
+Java Spring Boot + MySQL,66.72,1
+Django + PostgreSQL,73.93,0
+MEAN Stack,77.31,2
+MERN Stack,80.04,3
+MERN Stack,65.21,3
+Python Flask + PostgreSQL,78.4,4
+React + Node.js + MongoDB,47.94,5
+Python Flask + PostgreSQL,61.92,4
+MERN Stack,76.43,3
+Django + PostgreSQL,70.47,0
+Django + PostgreSQL,65.93,0
+React + Node.js + MongoDB,59.08,5
+Java Spring Boot + MySQL,63.08,1
+Django + PostgreSQL,69.27,0
+Django + PostgreSQL,61.76,0
+React + Node.js + MongoDB,59.37,5
+Django + PostgreSQL,58.67,0
+Java Spring Boot + MySQL,70.47,1
+Python Flask + PostgreSQL,69.83,4
+React + Node.js + MongoDB,60.47,5
+MEAN Stack,74.31,2
+Java Spring Boot + MySQL,77.86,1
+MEAN Stack,66.35,2
+Java Spring Boot + MySQL,73.35,1
+React + Node.js + MongoDB,70.55,5
+MERN Stack,65.84,3
+Django + PostgreSQL,69.31,0
+Django + PostgreSQL,64.48,0
+Django + PostgreSQL,72.24,0
+Python Flask + PostgreSQL,69.98,4
+MEAN Stack,65.47,2
+MERN Stack,64.16,3
+MEAN Stack,66.0,2
+React + Node.js + MongoDB,62.22,5
+Python Flask + PostgreSQL,63.34,4
+Python Flask + PostgreSQL,69.66,4
+MERN Stack,74.68,3
+Java Spring Boot + MySQL,69.65,1
+Django + PostgreSQL,65.38,0
+MERN Stack,76.07,3
+React + Node.js + MongoDB,78.72,5
+Django + PostgreSQL,71.92,0
+Django + PostgreSQL,69.99,0
+Django + PostgreSQL,75.67,0
+Django + PostgreSQL,75.59,0
+React + Node.js + MongoDB,67.25,5
+React + Node.js + MongoDB,76.62,5
+Python Flask + PostgreSQL,71.54,4
+Django + PostgreSQL,75.2,0
+React + Node.js + MongoDB,74.99,5
+Django + PostgreSQL,68.29,0
+MEAN Stack,67.17,2
+Django + PostgreSQL,56.78,0
+React + Node.js + MongoDB,65.53,5
+Django + PostgreSQL,69.59,0
+Python Flask + PostgreSQL,65.77,4
+Python Flask + PostgreSQL,70.92,4
+Django + PostgreSQL,68.13,0
+Java Spring Boot + MySQL,69.22,1
+MEAN Stack,62.55,2
+React + Node.js + MongoDB,72.07,5
+Django + PostgreSQL,63.48,0
+MERN Stack,70.78,3
+MERN Stack,69.31,3
+Java Spring Boot + MySQL,56.37,1
+MEAN Stack,53.66,2
+Django + PostgreSQL,61.5,0
+Java Spring Boot + MySQL,60.7,1
+Django + PostgreSQL,72.84,0
+MERN Stack,66.71,3
+Python Flask + PostgreSQL,64.98,4
+MERN Stack,59.0,3
+Python Flask + PostgreSQL,75.87,4
+MERN Stack,74.23,3
+MEAN Stack,76.3,2
+Python Flask + PostgreSQL,70.26,4
+MERN Stack,65.09,3
+Django + PostgreSQL,63.7,0
+Python Flask + PostgreSQL,71.01,4
+MEAN Stack,70.33,2
+Django + PostgreSQL,68.84,0
+Django + PostgreSQL,67.29,0
+Django + PostgreSQL,64.73,0
+MERN Stack,72.92,3
+MERN Stack,69.05,3
+React + Node.js + MongoDB,58.85,5
+Python Flask + PostgreSQL,63.59,4
+Django + PostgreSQL,65.36,0
+MEAN Stack,74.45,2
+Django + PostgreSQL,62.21,0
+React + Node.js + MongoDB,70.44,5
+Python Flask + PostgreSQL,57.79,4
+Python Flask + PostgreSQL,65.98,4
+Python Flask + PostgreSQL,65.32,4
+Java Spring Boot + MySQL,74.76,1
+Python Flask + PostgreSQL,70.04,4
+Django + PostgreSQL,67.31,0
+MERN Stack,71.48,3
+Django + PostgreSQL,59.84,0
+React + Node.js + MongoDB,70.54,5
+Django + PostgreSQL,66.69,0
+Java Spring Boot + MySQL,73.53,1
+Django + PostgreSQL,60.02,0
+Java Spring Boot + MySQL,76.48,1
+MERN Stack,57.44,3
+MERN Stack,76.24,3
+Django + PostgreSQL,63.16,0
+Django + PostgreSQL,69.97,0
+Python Flask + PostgreSQL,60.64,4
+Python Flask + PostgreSQL,64.49,4
+Python Flask + PostgreSQL,68.13,4
+Django + PostgreSQL,51.08,0
+Java Spring Boot + MySQL,67.57,1
+Django + PostgreSQL,75.11,0
+Django + PostgreSQL,71.07,0
+MERN Stack,74.23,3
+Java Spring Boot + MySQL,47.3,1
+React + Node.js + MongoDB,74.83,5
+Django + PostgreSQL,71.73,0
+React + Node.js + MongoDB,64.83,5
+Django + PostgreSQL,74.47,0
+Django + PostgreSQL,74.09,0
+Django + PostgreSQL,58.55,0
+MERN Stack,62.4,3
+MERN Stack,65.62,3
+Django + PostgreSQL,76.22,0
+MEAN Stack,71.64,2
+Django + PostgreSQL,66.64,0
+MERN Stack,60.09,3
+React + Node.js + MongoDB,73.99,5
+Django + PostgreSQL,69.91,0
+Django + PostgreSQL,58.43,0
+Java Spring Boot + MySQL,69.24,1
+Django + PostgreSQL,62.92,0
+Django + PostgreSQL,67.66,0
+Django + PostgreSQL,71.42,0
+Python Flask + PostgreSQL,55.64,4
+MERN Stack,75.91,3
+MERN Stack,67.97,3
+Java Spring Boot + MySQL,67.52,1
+React + Node.js + MongoDB,72.73,5
+React + Node.js + MongoDB,61.59,5
+Django + PostgreSQL,60.31,0
+Django + PostgreSQL,71.73,0
+MERN Stack,59.35,3
+Python Flask + PostgreSQL,69.13,4
+Java Spring Boot + MySQL,66.13,1
+React + Node.js + MongoDB,49.03,5
+Django + PostgreSQL,54.64,0
+Django + PostgreSQL,66.43,0
+MERN Stack,77.7,3
+Django + PostgreSQL,58.91,0
+MERN Stack,80.28,3
+Django + PostgreSQL,59.01,0
+Python Flask + PostgreSQL,58.48,4
+React + Node.js + MongoDB,77.17,5
+Java Spring Boot + MySQL,64.97,1
+MEAN Stack,71.02,2
+MERN Stack,79.35,3
+Java Spring Boot + MySQL,74.97,1
+React + Node.js + MongoDB,71.38,5
+Django + PostgreSQL,57.74,0
+MERN Stack,52.77,3
+React + Node.js + MongoDB,73.44,5
+Django + PostgreSQL,81.01,0
+React + Node.js + MongoDB,67.93,5
+React + Node.js + MongoDB,72.65,5
+React + Node.js + MongoDB,61.47,5
+MERN Stack,74.21,3
+Python Flask + PostgreSQL,80.43,4
+Django + PostgreSQL,62.96,0
+React + Node.js + MongoDB,66.67,5
+React + Node.js + MongoDB,76.39,5
+Java Spring Boot + MySQL,67.8,1
+Django + PostgreSQL,82.42,0
+React + Node.js + MongoDB,79.39,5
+Python Flask + PostgreSQL,77.93,4
+Django + PostgreSQL,75.44,0
+Django + PostgreSQL,73.75,0
+Django + PostgreSQL,68.72,0
+React + Node.js + MongoDB,68.6,5
+Java Spring Boot + MySQL,65.67,1
+React + Node.js + MongoDB,68.29,5
+Java Spring Boot + MySQL,64.81,1
+Java Spring Boot + MySQL,71.66,1
+Python Flask + PostgreSQL,74.38,4

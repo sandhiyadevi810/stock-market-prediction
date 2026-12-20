@@ -1,0 +1,142 @@
+{
+  "raw_rows": 370,
+  "raw_cols": 13,
+  "raw_missing_total": 12,
+  "raw_missing_by_col": {
+    "project_type": 1,
+    "expected_users": 1,
+    "budget": 2,
+    "performance_requirement": 1,
+    "scalability_requirement": 1,
+    "security_requirement": 1,
+    "performance_score": 1,
+    "scalability_score": 1,
+    "development_cost": 1,
+    "complexity_level": 1,
+    "suitability_score": 1
+  },
+  "duplicates_removed": 10,
+  "invalid_categorical_flagged": {
+    "expected_users": 1
+  },
+  "invalid_numeric_flagged": {
+    "development_cost_nonpositive": 1,
+    "performance_score_out_of_range": 1,
+    "scalability_score_out_of_range": 0,
+    "suitability_score_out_of_range": 0
+  },
+  "outliers_iqr": {
+    "performance_score": {
+      "global_iqr_count": 0,
+      "global_lower_fence": 6.81,
+      "global_upper_fence": 8.84
+    },
+    "scalability_score": {
+      "global_iqr_count": 93,
+      "global_lower_fence": 7.46,
+      "global_upper_fence": 8.86
+    },
+    "development_cost": {
+      "global_iqr_count": 50,
+      "global_lower_fence": 10750.0,
+      "global_upper_fence": 26150.0
+    },
+    "suitability_score": {
+      "global_iqr_count": 5,
+      "global_lower_fence": 49.14,
+      "global_upper_fence": 87.84
+    },
+    "within_stack_cost_outliers_fixed": [
+      {
+        "row": 70,
+        "stack": "Django + PostgreSQL",
+        "original": 185000.0,
+        "replaced_with": 17100.0
+      },
+      {
+        "row": 160,
+        "stack": "Django + PostgreSQL",
+        "original": 210000.0,
+        "replaced_with": 17100.0
+      },
+      {
+        "row": 250,
+        "stack": "Java Spring Boot + MySQL",
+        "original": 195000.0,
+        "replaced_with": 32200.0
+      }
+    ]
+  },
+  "cleaned_rows": 360,
+  "cleaned_missing_total": 0,
+  "cleaned_stack_distribution": {
+    "Django + PostgreSQL": 121,
+    "MERN Stack": 60,
+    "React + Node.js + MongoDB": 58,
+    "Java Spring Boot + MySQL": 48,
+    "Python Flask + PostgreSQL": 46,
+    "MEAN Stack": 27
+  },
+  "random_seed": 42,
+  "train_rows": 288,
+  "test_rows": 72,
+  "train_ratio": 0.8,
+  "test_ratio": 0.2,
+  "encoded_feature_count": 15,
+  "encoded_feature_columns": [
+    "expected_users",
+    "budget",
+    "performance_requirement",
+    "scalability_requirement",
+    "security_requirement",
+    "project_type_Blog/CMS",
+    "project_type_Booking System",
+    "project_type_E-commerce",
+    "project_type_Education/LMS",
+    "project_type_Enterprise Portal",
+    "project_type_FinTech",
+    "project_type_Healthcare",
+    "project_type_Portfolio",
+    "project_type_SaaS Dashboard",
+    "project_type_Social Media"
+  ],
+  "stack_label_map": {
+    "Django + PostgreSQL": 0,
+    "Java Spring Boot + MySQL": 1,
+    "MEAN Stack": 2,
+    "MERN Stack": 3,
+    "Python Flask + PostgreSQL": 4,
+    "React + Node.js + MongoDB": 5
+  },
+  "train_stack_distribution": {
+    "Django + PostgreSQL": 97,
+    "MERN Stack": 48,
+    "React + Node.js + MongoDB": 46,
+    "Java Spring Boot + MySQL": 38,
+    "Python Flask + PostgreSQL": 37,
+    "MEAN Stack": 22
+  },
+  "test_stack_distribution": {
+    "Django + PostgreSQL": 24,
+    "React + Node.js + MongoDB": 12,
+    "MERN Stack": 12,
+    "Java Spring Boot + MySQL": 10,
+    "Python Flask + PostgreSQL": 9,
+    "MEAN Stack": 5
+  },
+  "train_modes_used_for_imputation": {
+    "project_type": "Healthcare",
+    "expected_users": "Enterprise (500K+)",
+    "budget": "High",
+    "performance_requirement": "Very High",
+    "scalability_requirement": "Moderate",
+    "security_requirement": "Basic"
+  },
+  "suitability_train_median": 68.29,
+  "cost_summary_cleaned": {
+    "min": 11000,
+    "median": 18000,
+    "mean": 19439.17,
+    "max": 34500
+  }
+}

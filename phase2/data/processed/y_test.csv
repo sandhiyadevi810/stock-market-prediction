@@ -1,0 +1,73 @@
+technology_stack,suitability_score,technology_stack_id
+MEAN Stack,74.83,2
+Django + PostgreSQL,79.02,0
+Django + PostgreSQL,75.26,0
+React + Node.js + MongoDB,82.92,5
+Python Flask + PostgreSQL,63.15,4
+Python Flask + PostgreSQL,63.48,4
+MERN Stack,64.17,3
+Django + PostgreSQL,72.75,0
+Django + PostgreSQL,58.98,0
+Django + PostgreSQL,58.34,0
+Java Spring Boot + MySQL,76.04,1
+Python Flask + PostgreSQL,56.63,4
+Django + PostgreSQL,69.03,0
+Django + PostgreSQL,69.27,0
+React + Node.js + MongoDB,71.77,5
+Django + PostgreSQL,72.56,0
+MERN Stack,80.87,3
+MEAN Stack,73.34,2
+React + Node.js + MongoDB,77.74,5
+MEAN Stack,57.66,2
+Java Spring Boot + MySQL,71.6,1
+MERN Stack,75.44,3
+Django + PostgreSQL,76.44,0
+Django + PostgreSQL,64.17,0
+MERN Stack,68.88,3
+Python Flask + PostgreSQL,69.36,4
+Python Flask + PostgreSQL,57.89,4
+Java Spring Boot + MySQL,62.49,1
+Java Spring Boot + MySQL,69.91,1
+Django + PostgreSQL,59.13,0
+Django + PostgreSQL,63.53,0
+React + Node.js + MongoDB,73.18,5
+Django + PostgreSQL,67.16,0
+Django + PostgreSQL,67.06,0
+Django + PostgreSQL,70.68,0
+React + Node.js + MongoDB,74.41,5
+Django + PostgreSQL,76.7,0
+Django + PostgreSQL,63.73,0
+MERN Stack,64.01,3
+React + Node.js + MongoDB,71.2,5
+MEAN Stack,70.4,2
+Java Spring Boot + MySQL,82.73,1
+React + Node.js + MongoDB,69.84,5
+Python Flask + PostgreSQL,70.76,4
+Java Spring Boot + MySQL,63.61,1
+React + Node.js + MongoDB,64.54,5
+Django + PostgreSQL,62.98,0
+React + Node.js + MongoDB,73.01,5
+Django + PostgreSQL,58.52,0
+Python Flask + PostgreSQL,70.42,4
+MERN Stack,72.43,3
+Django + PostgreSQL,59.77,0
+MERN Stack,63.45,3
+MERN Stack,48.71,3
+MERN Stack,80.0,3
+Java Spring Boot + MySQL,63.24,1
+Java Spring Boot + MySQL,66.24,1
+React + Node.js + MongoDB,73.14,5
+Python Flask + PostgreSQL,70.74,4
+Java Spring Boot + MySQL,57.12,1
+Django + PostgreSQL,57.42,0
+Java Spring Boot + MySQL,69.45,1
+React + Node.js + MongoDB,68.82,5
+MERN Stack,78.7,3
+Django + PostgreSQL,60.77,0
+MEAN Stack,70.47,2
+Python Flask + PostgreSQL,58.52,4
+Django + PostgreSQL,64.64,0
+MERN Stack,76.17,3
+MERN Stack,75.87,3
+Django + PostgreSQL,70.72,0
+React + Node.js + MongoDB,61.1,5

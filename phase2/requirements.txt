@@ -1,0 +1,8 @@
+# Core data processing & visualization packages for Phase 2
+pandas>=2.2.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+
+# Optional: needed only for running 04_upload_to_supabase.py
+supabase>=2.10.0
+python-dotenv>=1.0.0

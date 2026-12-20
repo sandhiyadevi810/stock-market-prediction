@@ -1,0 +1,17 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Environment variables & secrets (NEVER commit!)
+.env
+.env.local
+.env.*
+!.env.example
+
+# VS Code / OS temporary files
+.vscode/
+.DS_Store
+Thumbs.db

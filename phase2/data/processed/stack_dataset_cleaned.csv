@@ -1,0 +1,361 @@
+project_type,expected_users,budget,performance_requirement,scalability_requirement,security_requirement,technology_stack,performance_score,scalability_score,development_cost,complexity_level,suitability_score,record_type
+E-commerce,Enterprise (500K+),Medium,High,Moderate,High,MERN Stack,7.96,8.33,17900,Medium,65.19,synthetic_prototype
+FinTech,Large (50K-500K),Medium,Very High,Moderate,Moderate,Java Spring Boot + MySQL,8.74,9.12,31300,High,66.13,synthetic_prototype
+Healthcare,Enterprise (500K+),High,Standard,Moderate,Moderate,Java Spring Boot + MySQL,8.59,8.91,31300,High,74.16,synthetic_prototype
+Social Media,Small (<1K),High,High,Low,Basic,MERN Stack,8.05,8.09,17400,Medium,76.43,synthetic_prototype
+Booking System,Small (<1K),High,Standard,High,High,Java Spring Boot + MySQL,8.65,8.99,30000,High,56.37,synthetic_prototype
+Booking System,Large (50K-500K),High,Very High,Moderate,Moderate,React + Node.js + MongoDB,8.21,8.22,19200,Medium,64.54,synthetic_prototype
+Booking System,Small (<1K),High,Standard,High,Basic,React + Node.js + MongoDB,7.96,8.18,18500,Medium,72.73,synthetic_prototype
+FinTech,Large (50K-500K),High,High,High,Basic,Java Spring Boot + MySQL,8.56,8.88,32700,High,74.76,synthetic_prototype
+SaaS Dashboard,Small (<1K),Medium,Very High,Moderate,High,Django + PostgreSQL,7.48,8.12,16400,Medium,59.13,synthetic_prototype
+Blog/CMS,Medium (1K-50K),High,Standard,High,Basic,Django + PostgreSQL,7.63,8.04,17300,Medium,62.92,synthetic_prototype
+Healthcare,Small (<1K),High,High,High,Basic,Java Spring Boot + MySQL,8.62,8.95,34200,High,66.72,synthetic_prototype
+Healthcare,Large (50K-500K),Low,Standard,Low,High,Django + PostgreSQL,7.59,7.93,17200,Medium,76.44,synthetic_prototype
+Enterprise Portal,Medium (1K-50K),Low,High,High,Moderate,MEAN Stack,7.83,8.45,23600,High,73.5,synthetic_prototype
+FinTech,Large (50K-500K),High,Very High,Low,Basic,Java Spring Boot + MySQL,8.55,9.14,33600,High,69.45,synthetic_prototype
+Healthcare,Medium (1K-50K),Medium,High,High,Basic,Django + PostgreSQL,7.72,8.12,17700,Medium,69.27,synthetic_prototype
+Blog/CMS,Large (50K-500K),Medium,Standard,Low,High,Django + PostgreSQL,7.49,8.1,16300,Medium,78.62,synthetic_prototype
+Booking System,Small (<1K),High,Standard,Moderate,Moderate,React + Node.js + MongoDB,8.02,8.19,18000,Medium,68.67,synthetic_prototype
+E-commerce,Large (50K-500K),High,Standard,Low,Moderate,MERN Stack,7.89,8.33,16900,Medium,65.84,synthetic_prototype
+E-commerce,Medium (1K-50K),High,Very High,Low,Moderate,MERN Stack,7.88,8.09,18400,Medium,68.88,synthetic_prototype
+FinTech,Medium (1K-50K),Low,Very High,Low,Moderate,Python Flask + PostgreSQL,7.49,7.22,12600,Low,57.89,synthetic_prototype
+SaaS Dashboard,Large (50K-500K),High,High,High,High,Java Spring Boot + MySQL,8.52,9.07,30700,High,62.49,synthetic_prototype
+Booking System,Enterprise (500K+),High,Standard,High,Basic,React + Node.js + MongoDB,8.04,8.2,18500,Medium,73.44,synthetic_prototype
+Social Media,Small (<1K),Medium,Standard,High,Basic,MERN Stack,8.11,8.31,18000,Medium,75.44,synthetic_prototype
+Education/LMS,Small (<1K),Medium,Standard,High,Basic,Django + PostgreSQL,7.73,7.88,15800,Medium,71.42,synthetic_prototype
+Booking System,Enterprise (500K+),High,Very High,Low,High,Java Spring Boot + MySQL,8.71,8.99,32100,High,63.61,synthetic_prototype
+FinTech,Medium (1K-50K),High,High,Low,Basic,Java Spring Boot + MySQL,8.56,9.06,31100,High,73.35,synthetic_prototype
+Portfolio,Medium (1K-50K),High,Very High,High,High,Java Spring Boot + MySQL,8.64,8.94,32200,High,68.04,synthetic_prototype
+Blog/CMS,Large (50K-500K),Low,Standard,Moderate,High,Django + PostgreSQL,7.74,8.09,16000,Medium,74.15,synthetic_prototype
+Social Media,Large (50K-500K),Medium,Very High,High,High,React + Node.js + MongoDB,8.09,8.31,19700,Medium,61.59,synthetic_prototype
+FinTech,Enterprise (500K+),High,Very High,Moderate,Moderate,Java Spring Boot + MySQL,8.68,9.05,31600,High,74.97,synthetic_prototype
+FinTech,Medium (1K-50K),High,Very High,High,High,Java Spring Boot + MySQL,8.56,9.07,31700,High,77.86,synthetic_prototype
+Blog/CMS,Large (50K-500K),High,Very High,Moderate,High,Django + PostgreSQL,7.64,7.89,18000,Medium,68.72,synthetic_prototype
+Social Media,Large (50K-500K),Low,Very High,Moderate,Basic,MERN Stack,8.08,8.08,19200,Medium,74.23,synthetic_prototype
+SaaS Dashboard,Enterprise (500K+),Low,Very High,Moderate,Basic,React + Node.js + MongoDB,7.99,8.38,18700,Medium,60.72,synthetic_prototype
+Booking System,Small (<1K),Low,Very High,Low,Moderate,Python Flask + PostgreSQL,7.27,7.39,12700,Low,63.15,synthetic_prototype
+Enterprise Portal,Enterprise (500K+),Low,Very High,High,High,Java Spring Boot + MySQL,8.51,8.93,33200,High,47.3,synthetic_prototype
+E-commerce,Large (50K-500K),Medium,Very High,High,Moderate,React + Node.js + MongoDB,8.01,8.44,18200,Medium,66.64,synthetic_prototype
+Education/LMS,Medium (1K-50K),Medium,Very High,Low,Moderate,Django + PostgreSQL,7.73,7.89,17400,Medium,75.43,synthetic_prototype
+Social Media,Large (50K-500K),High,High,High,Moderate,MERN Stack,7.97,8.17,18400,Medium,72.92,synthetic_prototype
+Booking System,Small (<1K),High,High,Moderate,Basic,React + Node.js + MongoDB,8.14,8.35,20100,Medium,77.74,synthetic_prototype
+Healthcare,Medium (1K-50K),Low,Very High,Moderate,Moderate,Django + PostgreSQL,7.6,8.01,18100,Medium,72.06,synthetic_prototype
+Portfolio,Enterprise (500K+),Low,Standard,Moderate,High,Python Flask + PostgreSQL,7.47,7.15,11600,Low,64.85,synthetic_prototype
+Social Media,Enterprise (500K+),High,Very High,Moderate,Moderate,React + Node.js + MongoDB,8.04,8.36,20300,Medium,68.6,synthetic_prototype
+Blog/CMS,Large (50K-500K),High,High,High,Moderate,Django + PostgreSQL,7.62,8.1,18300,Medium,65.36,synthetic_prototype
+Booking System,Enterprise (500K+),Medium,High,Moderate,Moderate,MEAN Stack,8.02,8.26,21800,High,74.45,synthetic_prototype
+Healthcare,Small (<1K),Low,Standard,Low,Moderate,Python Flask + PostgreSQL,7.45,7.38,12300,Low,69.98,synthetic_prototype
+Healthcare,Small (<1K),High,High,High,Moderate,Java Spring Boot + MySQL,8.63,9.11,34100,High,65.75,synthetic_prototype
+SaaS Dashboard,Medium (1K-50K),Medium,High,High,Basic,React + Node.js + MongoDB,7.96,8.43,18500,Medium,74.83,synthetic_prototype
+Healthcare,Medium (1K-50K),Medium,Standard,Low,Moderate,Django + PostgreSQL,7.68,8.12,16900,Medium,78.05,synthetic_prototype
+Education/LMS,Large (50K-500K),Low,Very High,Moderate,High,Django + PostgreSQL,7.75,7.94,18300,Medium,72.39,synthetic_prototype
+Booking System,Large (50K-500K),High,Very High,Moderate,Moderate,React + Node.js + MongoDB,8.07,8.39,21000,Medium,70.61,synthetic_prototype
+Healthcare,Small (<1K),Low,High,Moderate,High,Django + PostgreSQL,7.66,8.08,17500,Medium,69.59,synthetic_prototype
+E-commerce,Enterprise (500K+),High,Very High,Moderate,High,Java Spring Boot + MySQL,8.46,8.97,32900,High,72.28,synthetic_prototype
+Healthcare,Enterprise (500K+),Medium,Very High,Low,Basic,Django + PostgreSQL,7.72,7.91,16400,Medium,71.73,synthetic_prototype
+Healthcare,Small (<1K),High,High,Moderate,High,Django + PostgreSQL,7.66,8.03,18400,Medium,70.78,synthetic_prototype
+E-commerce,Medium (1K-50K),Medium,Very High,Low,Moderate,MERN Stack,7.95,8.18,18400,Medium,67.69,synthetic_prototype
+Booking System,Enterprise (500K+),High,Very High,Moderate,Moderate,MEAN Stack,7.93,8.45,23900,High,67.17,synthetic_prototype
+E-commerce,Medium (1K-50K),High,Standard,Low,Basic,MERN Stack,8.15,8.25,17900,Medium,76.07,synthetic_prototype
+Portfolio,Enterprise (500K+),High,Very High,Low,High,Java Spring Boot + MySQL,8.46,9.14,31700,High,63.24,synthetic_prototype
+FinTech,Small (<1K),Low,Standard,Low,Basic,Python Flask + PostgreSQL,7.27,7.36,11800,Low,69.66,synthetic_prototype
+Social Media,Small (<1K),High,Standard,Moderate,Moderate,MERN Stack,7.95,8.18,18000,Medium,69.32,synthetic_prototype
+Education/LMS,Enterprise (500K+),Medium,Very High,Moderate,Basic,Django + PostgreSQL,7.46,7.99,18200,Medium,64.73,synthetic_prototype
+Booking System,Enterprise (500K+),Low,Standard,Moderate,Basic,React + Node.js + MongoDB,8.02,8.32,19900,Medium,68.29,synthetic_prototype
+Portfolio,Large (50K-500K),High,Very High,Moderate,Basic,MERN Stack,7.99,8.23,19200,Medium,63.45,synthetic_prototype
+Enterprise Portal,Enterprise (500K+),Low,High,High,High,MEAN Stack,7.76,8.35,21400,High,53.66,synthetic_prototype
+SaaS Dashboard,Small (<1K),High,Standard,Moderate,High,MEAN Stack,7.96,8.3,21700,High,65.05,synthetic_prototype
+FinTech,Large (50K-500K),Low,Very High,Low,Basic,Django + PostgreSQL,7.64,7.93,17100,Medium,60.82,synthetic_prototype
+FinTech,Small (<1K),Medium,High,Low,Basic,React + Node.js + MongoDB,8.13,8.32,18700,Medium,67.51,synthetic_prototype
+Education/LMS,Medium (1K-50K),High,Very High,Moderate,High,Django + PostgreSQL,7.61,7.97,17800,Medium,67.06,synthetic_prototype
+Enterprise Portal,Small (<1K),High,Very High,Moderate,Moderate,MEAN Stack,7.97,8.51,22900,High,66.35,synthetic_prototype
+Healthcare,Medium (1K-50K),Medium,High,Low,High,Django + PostgreSQL,7.48,7.91,17100,Medium,81.01,synthetic_prototype
+Social Media,Large (50K-500K),Medium,Standard,Low,High,React + Node.js + MongoDB,8.07,8.33,19800,Medium,70.54,synthetic_prototype
+Education/LMS,Enterprise (500K+),Medium,High,Low,Basic,Django + PostgreSQL,7.52,7.88,18200,Medium,72.56,synthetic_prototype
+Social Media,Enterprise (500K+),Medium,Very High,Moderate,Basic,MERN Stack,8.14,8.25,17900,Medium,77.7,synthetic_prototype
+Healthcare,Medium (1K-50K),High,Standard,Low,Basic,Django + PostgreSQL,7.47,7.89,18200,Medium,74.09,synthetic_prototype
+Enterprise Portal,Medium (1K-50K),Low,High,Moderate,Basic,MERN Stack,8.03,8.27,19000,Medium,59.0,synthetic_prototype
+FinTech,Medium (1K-50K),High,High,High,Moderate,Java Spring Boot + MySQL,8.53,9.1,30000,High,73.53,synthetic_prototype
+Healthcare,Small (<1K),Medium,High,Low,Moderate,Django + PostgreSQL,7.5,8.13,16300,Medium,75.67,synthetic_prototype
+E-commerce,Enterprise (500K+),Low,Very High,Low,Moderate,MERN Stack,7.99,8.34,19300,Medium,60.09,synthetic_prototype
+Blog/CMS,Small (<1K),Medium,High,High,Basic,Django + PostgreSQL,7.57,8.01,16900,Medium,65.38,synthetic_prototype
+Healthcare,Small (<1K),High,Very High,Low,High,Java Spring Boot + MySQL,8.69,9.04,31200,High,65.7,synthetic_prototype
+E-commerce,Enterprise (500K+),Medium,Very High,High,Basic,MERN Stack,7.99,8.09,18000,Medium,69.31,synthetic_prototype
+Social Media,Small (<1K),High,High,Moderate,Moderate,MERN Stack,8.14,8.15,17900,Medium,70.76,synthetic_prototype
+Education/LMS,Small (<1K),Low,Very High,High,High,Django + PostgreSQL,7.56,8.07,18200,Medium,58.98,synthetic_prototype
+SaaS Dashboard,Medium (1K-50K),High,High,Low,High,MEAN Stack,7.79,8.28,22800,High,63.69,synthetic_prototype
+SaaS Dashboard,Large (50K-500K),Low,High,High,Moderate,React + Node.js + MongoDB,7.99,8.23,20000,Medium,58.85,synthetic_prototype
+FinTech,Small (<1K),Low,Standard,Low,High,Django + PostgreSQL,7.64,7.95,16300,Medium,67.16,synthetic_prototype
+FinTech,Enterprise (500K+),Medium,High,Moderate,High,Java Spring Boot + MySQL,8.55,9.01,33800,High,70.47,synthetic_prototype
+FinTech,Medium (1K-50K),Medium,High,High,Moderate,Django + PostgreSQL,7.68,7.99,17700,Medium,68.07,synthetic_prototype
+Healthcare,Medium (1K-50K),High,Standard,Moderate,Moderate,Django + PostgreSQL,7.5,7.85,18000,Medium,77.63,synthetic_prototype
+E-commerce,Medium (1K-50K),Medium,Very High,Low,High,MERN Stack,7.98,8.24,17000,Medium,59.35,synthetic_prototype
+Booking System,Enterprise (500K+),Low,Very High,Moderate,Basic,React + Node.js + MongoDB,8.0,8.28,20500,Medium,62.22,synthetic_prototype
+Education/LMS,Large (50K-500K),Low,High,Low,High,Django + PostgreSQL,7.59,7.98,16500,Medium,75.2,synthetic_prototype
+Portfolio,Small (<1K),Medium,Very High,High,Moderate,Python Flask + PostgreSQL,7.4,7.42,12600,Low,61.92,synthetic_prototype
+Portfolio,Small (<1K),Medium,Very High,High,Basic,Python Flask + PostgreSQL,7.26,7.35,12500,Low,58.48,synthetic_prototype
+FinTech,Enterprise (500K+),Medium,Standard,Low,Basic,MERN Stack,7.53,8.08,17600,Medium,69.05,synthetic_prototype
+Portfolio,Large (50K-500K),Medium,Very High,High,Moderate,Python Flask + PostgreSQL,7.3,7.4,11400,Low,57.79,synthetic_prototype
+E-commerce,Medium (1K-50K),High,Very High,High,Basic,Java Spring Boot + MySQL,8.52,9.05,30400,High,67.8,synthetic_prototype
+Enterprise Portal,Medium (1K-50K),Low,Very High,Low,Moderate,MEAN Stack,7.83,8.38,22900,High,57.66,synthetic_prototype
+Portfolio,Enterprise (500K+),Low,Very High,Moderate,Moderate,Python Flask + PostgreSQL,7.25,7.21,11200,Low,63.48,synthetic_prototype
+Education/LMS,Enterprise (500K+),High,High,High,Basic,MEAN Stack,7.81,8.45,23300,High,67.17,synthetic_prototype
+E-commerce,Small (<1K),High,Standard,Moderate,Basic,MERN Stack,7.96,8.13,16700,Medium,72.43,synthetic_prototype
+Enterprise Portal,Large (50K-500K),Medium,Standard,High,High,Django + PostgreSQL,7.68,8.1,18000,Medium,59.59,synthetic_prototype
+Healthcare,Large (50K-500K),Low,Very High,Moderate,Basic,Django + PostgreSQL,7.6,8.0,18300,Medium,63.48,synthetic_prototype
+Portfolio,Enterprise (500K+),High,High,High,Moderate,Java Spring Boot + MySQL,8.56,8.97,32500,High,66.06,synthetic_prototype
+Social Media,Medium (1K-50K),High,High,Moderate,High,Java Spring Boot + MySQL,7.86,8.95,32800,High,63.08,synthetic_prototype
+Enterprise Portal,Medium (1K-50K),Low,High,Moderate,Basic,MEAN Stack,8.0,8.53,22100,High,62.55,synthetic_prototype
+Blog/CMS,Large (50K-500K),Low,Very High,High,Basic,Django + PostgreSQL,7.62,7.86,17500,Medium,56.62,synthetic_prototype
+SaaS Dashboard,Large (50K-500K),Low,Very High,Low,Moderate,React + Node.js + MongoDB,8.03,8.2,19700,Medium,63.06,synthetic_prototype
+Social Media,Enterprise (500K+),Low,High,Low,Moderate,MERN Stack,7.88,8.29,17600,Medium,65.21,synthetic_prototype
+Education/LMS,Medium (1K-50K),Low,High,Moderate,High,Django + PostgreSQL,7.54,7.94,17900,Medium,67.29,synthetic_prototype
+FinTech,Enterprise (500K+),Low,Standard,High,Moderate,Django + PostgreSQL,7.59,8.01,15700,Medium,58.43,synthetic_prototype
+Enterprise Portal,Small (<1K),Medium,Standard,Moderate,Basic,React + Node.js + MongoDB,8.15,8.41,18200,Medium,69.84,synthetic_prototype
+Booking System,Large (50K-500K),Medium,High,Low,Moderate,React + Node.js + MongoDB,8.22,8.16,18900,Medium,74.99,synthetic_prototype
+SaaS Dashboard,Enterprise (500K+),High,Very High,High,Basic,MEAN Stack,7.88,8.27,22600,High,74.61,synthetic_prototype
+Blog/CMS,Enterprise (500K+),Low,Standard,High,Basic,Python Flask + PostgreSQL,7.5,7.43,12900,Low,64.96,synthetic_prototype
+Healthcare,Small (<1K),High,Very High,Low,Moderate,Django + PostgreSQL,7.56,7.97,16700,Medium,66.69,synthetic_prototype
+Blog/CMS,Small (<1K),High,Standard,Moderate,High,Django + PostgreSQL,7.52,8.0,18300,Medium,73.75,synthetic_prototype
+Healthcare,Enterprise (500K+),High,Very High,Low,Basic,Java Spring Boot + MySQL,8.64,8.91,32200,High,67.57,synthetic_prototype
+Education/LMS,Enterprise (500K+),High,High,Moderate,High,Java Spring Boot + MySQL,8.68,9.01,31400,High,69.65,synthetic_prototype
+Social Media,Small (<1K),Medium,Standard,Low,Moderate,Python Flask + PostgreSQL,7.28,7.3,11400,Low,70.27,synthetic_prototype
+Education/LMS,Large (50K-500K),Low,High,High,Moderate,Django + PostgreSQL,7.64,7.87,16300,Medium,69.27,synthetic_prototype
+Education/LMS,Enterprise (500K+),Low,High,Moderate,High,Django + PostgreSQL,7.71,8.04,17400,Medium,70.72,synthetic_prototype
+SaaS Dashboard,Medium (1K-50K),Medium,High,High,High,React + Node.js + MongoDB,8.01,8.37,19400,Medium,61.47,synthetic_prototype
+SaaS Dashboard,Small (<1K),Medium,Standard,Moderate,Moderate,React + Node.js + MongoDB,8.04,8.31,18600,Medium,70.44,synthetic_prototype
+Blog/CMS,Enterprise (500K+),High,Very High,Low,High,Java Spring Boot + MySQL,8.62,9.06,30100,High,64.97,synthetic_prototype
+Blog/CMS,Small (<1K),Medium,High,Low,High,Django + PostgreSQL,7.59,7.97,16100,Medium,68.18,synthetic_prototype
+FinTech,Small (<1K),High,Very High,Low,Basic,Java Spring Boot + MySQL,8.73,9.0,33300,High,69.22,synthetic_prototype
+Healthcare,Large (50K-500K),Low,Very High,Moderate,High,Django + PostgreSQL,7.59,8.0,15700,Medium,66.59,synthetic_prototype
+Social Media,Medium (1K-50K),Medium,High,High,Moderate,MERN Stack,8.12,8.12,19100,Medium,70.06,synthetic_prototype
+Blog/CMS,Medium (1K-50K),High,Standard,High,Moderate,Django + PostgreSQL,7.73,7.97,15800,Medium,65.93,synthetic_prototype
+E-commerce,Enterprise (500K+),Low,Very High,High,Basic,MERN Stack,7.92,8.13,18900,Medium,62.4,synthetic_prototype
+SaaS Dashboard,Enterprise (500K+),Medium,Standard,Low,Moderate,MEAN Stack,7.75,8.42,21900,High,74.31,synthetic_prototype
+SaaS Dashboard,Enterprise (500K+),High,Standard,Low,Basic,MEAN Stack,7.81,8.37,21900,High,77.31,synthetic_prototype
+Social Media,Medium (1K-50K),High,Very High,Moderate,Moderate,React + Node.js + MongoDB,8.18,8.18,20200,Medium,70.55,synthetic_prototype
+Social Media,Medium (1K-50K),Low,Standard,Low,Basic,MERN Stack,7.93,8.09,17300,Medium,76.24,synthetic_prototype
+E-commerce,Enterprise (500K+),Medium,High,High,Basic,React + Node.js + MongoDB,8.23,8.41,18600,Medium,73.18,synthetic_prototype
+Portfolio,Enterprise (500K+),Low,Standard,Moderate,Basic,Python Flask + PostgreSQL,7.47,7.28,12800,Low,70.76,synthetic_prototype
+E-commerce,Enterprise (500K+),Low,High,High,High,Django + PostgreSQL,7.57,8.09,17200,Medium,51.08,synthetic_prototype
+Enterprise Portal,Enterprise (500K+),High,Standard,High,High,Java Spring Boot + MySQL,8.75,8.96,34100,High,75.85,synthetic_prototype
+SaaS Dashboard,Enterprise (500K+),Medium,High,Low,High,React + Node.js + MongoDB,8.22,8.24,21000,Medium,65.85,synthetic_prototype
+Portfolio,Enterprise (500K+),Low,High,Low,Moderate,Python Flask + PostgreSQL,7.27,7.25,12000,Low,71.54,synthetic_prototype
+Booking System,Enterprise (500K+),High,Standard,High,Moderate,MEAN Stack,7.98,8.32,23100,High,68.57,synthetic_prototype
+FinTech,Small (<1K),Medium,Standard,Moderate,High,Django + PostgreSQL,7.51,8.12,17400,Medium,67.66,synthetic_prototype
+Booking System,Enterprise (500K+),Low,High,High,Moderate,React + Node.js + MongoDB,7.98,8.19,18600,Medium,60.68,synthetic_prototype
+SaaS Dashboard,Small (<1K),Low,Very High,Low,Basic,React + Node.js + MongoDB,8.11,8.36,19900,Medium,61.1,synthetic_prototype
+Social Media,Medium (1K-50K),High,High,Low,Moderate,MERN Stack,8.06,8.31,17500,Medium,70.78,synthetic_prototype
+Booking System,Small (<1K),High,Very High,Low,Basic,React + Node.js + MongoDB,8.14,8.33,19700,Medium,73.14,synthetic_prototype
+Blog/CMS,Large (50K-500K),High,Standard,Low,High,Django + PostgreSQL,7.58,8.07,16200,Medium,71.07,synthetic_prototype
+FinTech,Small (<1K),High,Very High,Moderate,Moderate,Java Spring Boot + MySQL,8.63,9.07,32100,High,73.31,synthetic_prototype
+Blog/CMS,Small (<1K),Medium,High,High,Moderate,Django + PostgreSQL,7.48,7.85,16200,Medium,67.74,synthetic_prototype
+Healthcare,Medium (1K-50K),Medium,Very High,Moderate,High,Django + PostgreSQL,7.64,7.97,16500,Medium,72.75,synthetic_prototype
+Portfolio,Enterprise (500K+),Low,Standard,Low,High,Python Flask + PostgreSQL,7.33,7.32,11500,Low,66.31,synthetic_prototype
+FinTech,Enterprise (500K+),Low,Very High,Low,Moderate,Django + PostgreSQL,7.58,8.15,16500,Medium,58.34,synthetic_prototype
+Social Media,Enterprise (500K+),High,Very High,Moderate,High,Java Spring Boot + MySQL,8.67,8.95,31500,Medium,67.52,synthetic_prototype
+Social Media,Medium (1K-50K),Medium,Standard,Moderate,Basic,MERN Stack,7.9,8.25,17500,Medium,80.28,synthetic_prototype
+Booking System,Medium (1K-50K),High,Standard,Low,Basic,React + Node.js + MongoDB,7.97,8.39,19300,Medium,78.72,synthetic_prototype
+Healthcare,Enterprise (500K+),Low,Standard,Moderate,Basic,Django + PostgreSQL,7.74,8.0,17300,Medium,69.97,synthetic_prototype
+Education/LMS,Medium (1K-50K),High,High,High,Moderate,Django + PostgreSQL,7.63,8.08,17400,Medium,71.73,synthetic_prototype
+Education/LMS,Enterprise (500K+),Low,Very High,Low,Basic,Python Flask + PostgreSQL,7.3,7.4,11800,Low,58.52,synthetic_prototype
+Education/LMS,Enterprise (500K+),Medium,Standard,Moderate,High,Django + PostgreSQL,7.74,8.02,17100,Medium,76.22,synthetic_prototype
+FinTech,Small (<1K),Low,Very High,Low,Moderate,Django + PostgreSQL,7.7,7.99,17600,Medium,58.91,synthetic_prototype
+FinTech,Large (50K-500K),Medium,Standard,High,High,Django + PostgreSQL,7.51,8.11,17600,Medium,72.24,synthetic_prototype
+Healthcare,Medium (1K-50K),Low,Very High,High,Basic,Django + PostgreSQL,7.65,7.95,15900,Medium,59.01,synthetic_prototype
+SaaS Dashboard,Small (<1K),Medium,High,High,High,React + Node.js + MongoDB,8.15,8.18,20900,Medium,62.5,synthetic_prototype
+SaaS Dashboard,Enterprise (500K+),High,High,Low,Basic,MEAN Stack,7.91,8.33,22700,High,74.83,synthetic_prototype
+Social Media,Small (<1K),High,High,Low,Moderate,MERN Stack,7.96,8.21,18900,Medium,69.09,synthetic_prototype
+Portfolio,Large (50K-500K),Low,Standard,Moderate,Moderate,Python Flask + PostgreSQL,7.48,7.24,12200,Low,77.4,synthetic_prototype
+FinTech,Enterprise (500K+),Medium,High,Low,High,Django + PostgreSQL,7.45,7.99,18300,Medium,67.31,synthetic_prototype
+Blog/CMS,Enterprise (500K+),Medium,Standard,Low,Moderate,Python Flask + PostgreSQL,7.38,7.43,11200,Low,74.38,synthetic_prototype
+FinTech,Large (50K-500K),High,Very High,High,Basic,Java Spring Boot + MySQL,8.74,8.91,32200,High,76.04,synthetic_prototype
+FinTech,Medium (1K-50K),Low,Standard,Moderate,Moderate,Django + PostgreSQL,7.67,7.99,16600,Medium,72.04,synthetic_prototype
+Healthcare,Medium (1K-50K),Low,Very High,Low,Moderate,Django + PostgreSQL,7.67,7.89,16300,Medium,62.98,synthetic_prototype
+Portfolio,Enterprise (500K+),High,Very High,Low,Moderate,Java Spring Boot + MySQL,8.5,9.03,32200,High,66.24,synthetic_prototype
+SaaS Dashboard,Small (<1K),Low,Very High,Moderate,Basic,React + Node.js + MongoDB,8.07,8.25,19100,Medium,60.47,synthetic_prototype
+SaaS Dashboard,Medium (1K-50K),Low,Standard,Moderate,Basic,React + Node.js + MongoDB,8.18,8.38,18000,Medium,68.82,synthetic_prototype
+FinTech,Enterprise (500K+),Medium,Very High,Low,Moderate,Django + PostgreSQL,7.48,8.05,17700,Medium,64.64,synthetic_prototype
+Blog/CMS,Small (<1K),High,Very High,High,High,Java Spring Boot + MySQL,8.53,8.97,31700,High,60.87,synthetic_prototype
+Booking System,Medium (1K-50K),Low,Very High,Low,Basic,React + Node.js + MongoDB,8.0,8.26,19500,Medium,67.25,synthetic_prototype
+Healthcare,Large (50K-500K),Medium,High,Moderate,High,Django + PostgreSQL,7.5,8.1,17100,Medium,77.64,synthetic_prototype
+SaaS Dashboard,Large (50K-500K),Low,Standard,Low,High,Django + PostgreSQL,7.6,7.93,15800,Medium,60.02,synthetic_prototype
+E-commerce,Large (50K-500K),Medium,Standard,Moderate,High,Django + PostgreSQL,7.48,8.15,16100,Medium,69.31,synthetic_prototype
+FinTech,Medium (1K-50K),Low,Very High,Low,Moderate,Django + PostgreSQL,7.59,7.97,16600,Medium,66.64,synthetic_prototype
+SaaS Dashboard,Small (<1K),Medium,Very High,High,Basic,React + Node.js + MongoDB,8.23,8.37,18200,Medium,71.77,synthetic_prototype
+Social Media,Enterprise (500K+),Medium,Standard,High,Basic,MERN Stack,7.91,8.13,17700,Medium,79.35,synthetic_prototype
+SaaS Dashboard,Large (50K-500K),Low,High,Low,Moderate,Python Flask + PostgreSQL,7.49,7.17,12800,Low,64.98,synthetic_prototype
+FinTech,Medium (1K-50K),High,Very High,Moderate,High,Java Spring Boot + MySQL,8.71,9.04,33100,High,76.48,synthetic_prototype
+Enterprise Portal,Large (50K-500K),Medium,Very High,Moderate,High,Java Spring Boot + MySQL,8.51,8.95,31600,High,63.27,synthetic_prototype
+FinTech,Large (50K-500K),Low,Standard,High,Basic,Django + PostgreSQL,7.54,7.94,17300,Medium,60.31,synthetic_prototype
+Healthcare,Small (<1K),Low,Very High,Moderate,Basic,Django + PostgreSQL,7.55,8.01,16800,Medium,58.67,synthetic_prototype
+Education/LMS,Medium (1K-50K),Low,High,Moderate,High,Django + PostgreSQL,7.68,8.0,16100,Medium,68.82,synthetic_prototype
+Healthcare,Enterprise (500K+),High,Standard,High,Basic,Django + PostgreSQL,7.6,8.02,17200,Medium,65.58,synthetic_prototype
+Blog/CMS,Medium (1K-50K),Low,Very High,Low,Basic,Python Flask + PostgreSQL,7.27,7.37,11400,Low,70.74,synthetic_prototype
+Enterprise Portal,Medium (1K-50K),Low,Very High,Low,Basic,MERN Stack,8.01,8.18,17200,Medium,61.01,synthetic_prototype
+Portfolio,Enterprise (500K+),High,High,Low,Moderate,Python Flask + PostgreSQL,7.46,7.23,12300,Low,69.36,synthetic_prototype
+Booking System,Medium (1K-50K),Low,High,Moderate,Moderate,React + Node.js + MongoDB,8.13,8.19,20700,Medium,68.04,synthetic_prototype
+Social Media,Large (50K-500K),High,Very High,Low,Basic,MERN Stack,7.87,8.23,18700,Medium,73.97,synthetic_prototype
+SaaS Dashboard,Enterprise (500K+),High,High,Moderate,Basic,React + Node.js + MongoDB,8.19,8.38,19800,Medium,76.62,synthetic_prototype
+Social Media,Enterprise (500K+),Medium,Very High,Low,Basic,MERN Stack,8.01,8.2,17800,Medium,74.21,synthetic_prototype
+SaaS Dashboard,Small (<1K),Medium,Standard,High,Moderate,React + Node.js + MongoDB,8.17,8.17,20700,Medium,71.05,synthetic_prototype
+E-commerce,Large (50K-500K),High,High,Low,High,Java Spring Boot + MySQL,8.65,8.98,32400,High,64.81,synthetic_prototype
+Healthcare,Enterprise (500K+),Medium,Very High,Moderate,Basic,Django + PostgreSQL,7.63,8.05,17200,Medium,65.07,synthetic_prototype
+Healthcare,Large (50K-500K),Low,High,Low,High,Django + PostgreSQL,7.63,7.92,15900,Medium,72.14,synthetic_prototype
+E-commerce,Large (50K-500K),High,Very High,Moderate,Moderate,MERN Stack,7.87,8.09,17600,Medium,64.16,synthetic_prototype
+SaaS Dashboard,Small (<1K),Low,High,High,High,React + Node.js + MongoDB,8.19,8.18,20400,Medium,49.03,synthetic_prototype
+Enterprise Portal,Large (50K-500K),High,Very High,Low,Moderate,Java Spring Boot + MySQL,8.6,8.86,33600,High,69.91,synthetic_prototype
+Healthcare,Large (50K-500K),High,Very High,Moderate,High,Django + PostgreSQL,7.58,7.89,16900,Medium,69.99,synthetic_prototype
+Portfolio,Small (<1K),High,Standard,Low,High,Python Flask + PostgreSQL,7.44,7.42,11700,Low,69.83,synthetic_prototype
+Social Media,Small (<1K),High,Very High,Low,High,Java Spring Boot + MySQL,8.63,9.08,34300,High,57.12,synthetic_prototype
+Blog/CMS,Medium (1K-50K),Low,Standard,High,Moderate,Python Flask + PostgreSQL,7.34,7.31,11700,Low,70.04,synthetic_prototype
+Portfolio,Medium (1K-50K),Low,High,High,High,Python Flask + PostgreSQL,7.86,7.37,12200,Low,58.52,synthetic_prototype
+Portfolio,Large (50K-500K),High,High,Low,Moderate,Python Flask + PostgreSQL,7.5,7.31,12500,Low,70.42,synthetic_prototype
+Blog/CMS,Large (50K-500K),Low,Very High,High,High,Django + PostgreSQL,7.5,7.99,16500,Medium,62.21,synthetic_prototype
+E-commerce,Medium (1K-50K),High,Very High,Moderate,High,Java Spring Boot + MySQL,8.57,9.05,34300,High,65.88,synthetic_prototype
+Education/LMS,Medium (1K-50K),High,Very High,Moderate,Basic,Django + PostgreSQL,7.6,8.08,17900,Medium,63.73,synthetic_prototype
+E-commerce,Medium (1K-50K),Low,High,Low,Basic,MERN Stack,8.02,8.18,19200,Medium,75.91,synthetic_prototype
+FinTech,Large (50K-500K),Medium,High,Low,Basic,MERN Stack,7.99,8.11,17800,Medium,74.08,synthetic_prototype
+Portfolio,Enterprise (500K+),Medium,Standard,High,High,Django + PostgreSQL,7.65,8.1,17800,Medium,59.84,synthetic_prototype
+E-commerce,Enterprise (500K+),Low,High,Low,High,Django + PostgreSQL,7.7,7.97,16300,Medium,57.42,synthetic_prototype
+Enterprise Portal,Medium (1K-50K),Medium,Standard,Low,Moderate,MEAN Stack,7.87,8.39,22800,High,71.02,synthetic_prototype
+SaaS Dashboard,Large (50K-500K),High,High,Low,Moderate,Python Flask + PostgreSQL,7.34,7.37,12200,Low,65.98,synthetic_prototype
+SaaS Dashboard,Small (<1K),High,Very High,Low,Basic,React + Node.js + MongoDB,8.07,8.41,18000,Medium,71.38,synthetic_prototype
+Booking System,Large (50K-500K),High,High,Low,Moderate,React + Node.js + MongoDB,8.24,8.22,19900,Medium,71.2,synthetic_prototype
+SaaS Dashboard,Small (<1K),High,Standard,Low,High,MEAN Stack,7.86,8.37,24100,High,59.2,synthetic_prototype
+Social Media,Small (<1K),Low,Very High,High,High,MERN Stack,7.93,8.19,17500,Medium,46.81,synthetic_prototype
+FinTech,Small (<1K),Low,High,Low,High,Django + PostgreSQL,7.51,7.91,17800,Medium,63.7,synthetic_prototype
+FinTech,Medium (1K-50K),High,Standard,High,Basic,Java Spring Boot + MySQL,8.65,9.01,33000,High,71.66,synthetic_prototype
+Social Media,Large (50K-500K),High,Very High,Moderate,Basic,React + Node.js + MongoDB,8.0,8.39,21000,Medium,74.41,synthetic_prototype
+Portfolio,Enterprise (500K+),Low,Standard,Low,High,Python Flask + PostgreSQL,7.44,7.26,11200,Low,71.01,synthetic_prototype
+SaaS Dashboard,Small (<1K),High,Very High,Low,High,Java Spring Boot + MySQL,8.7,9.02,34500,High,60.7,synthetic_prototype
+Education/LMS,Large (50K-500K),High,High,Moderate,High,Django + PostgreSQL,7.55,8.07,16300,Medium,78.26,synthetic_prototype
+FinTech,Small (<1K),High,Standard,Low,Basic,Django + PostgreSQL,7.73,7.94,16800,Medium,64.48,synthetic_prototype
+Healthcare,Large (50K-500K),Medium,Standard,High,High,Django + PostgreSQL,7.59,7.99,16200,Medium,77.58,synthetic_prototype
+Portfolio,Enterprise (500K+),High,Very High,Moderate,Moderate,Java Spring Boot + MySQL,8.52,8.91,31700,High,65.67,synthetic_prototype
+SaaS Dashboard,Large (50K-500K),High,Standard,Moderate,Basic,React + Node.js + MongoDB,8.23,8.35,20300,Medium,80.53,synthetic_prototype
+Enterprise Portal,Medium (1K-50K),Low,Very High,Low,Moderate,Python Flask + PostgreSQL,7.42,7.43,11800,Low,56.63,synthetic_prototype
+Portfolio,Small (<1K),High,High,High,Moderate,Python Flask + PostgreSQL,7.3,7.18,11000,Low,60.27,synthetic_prototype
+SaaS Dashboard,Large (50K-500K),Low,Standard,Moderate,Moderate,Django + PostgreSQL,7.64,8.03,18300,Medium,63.34,synthetic_prototype
+Education/LMS,Enterprise (500K+),High,Standard,Moderate,High,Django + PostgreSQL,7.56,8.04,18400,Medium,75.59,synthetic_prototype
+Portfolio,Enterprise (500K+),Medium,Standard,Moderate,High,Django + PostgreSQL,7.52,8.11,16100,Medium,63.53,synthetic_prototype
+Booking System,Small (<1K),Low,Very High,High,High,React + Node.js + MongoDB,8.06,8.36,19800,Medium,47.94,synthetic_prototype
+Education/LMS,Large (50K-500K),Medium,Standard,High,Moderate,Django + PostgreSQL,7.75,7.92,15700,Medium,71.92,synthetic_prototype
+Blog/CMS,Enterprise (500K+),High,Standard,Moderate,Basic,Django + PostgreSQL,7.49,8.12,17800,Medium,69.91,synthetic_prototype
+FinTech,Large (50K-500K),Low,High,High,Basic,Django + PostgreSQL,7.55,7.94,17100,Medium,57.74,synthetic_prototype
+Blog/CMS,Large (50K-500K),High,Standard,Low,Moderate,Django + PostgreSQL,7.66,8.11,17600,Medium,75.26,synthetic_prototype
+Blog/CMS,Large (50K-500K),High,Standard,High,Basic,MERN Stack,8.09,8.3,18300,Medium,63.92,synthetic_prototype
+Blog/CMS,Medium (1K-50K),High,High,High,Moderate,Django + PostgreSQL,7.52,8.07,17300,Medium,62.96,synthetic_prototype
+E-commerce,Small (<1K),Medium,Very High,Moderate,Moderate,MERN Stack,7.93,8.26,18600,Medium,69.89,synthetic_prototype
+FinTech,Enterprise (500K+),Low,Standard,Moderate,Basic,Django + PostgreSQL,7.71,8.03,16400,Medium,59.77,synthetic_prototype
+Healthcare,Medium (1K-50K),Medium,Very High,Moderate,Basic,Django + PostgreSQL,7.64,7.96,16100,Medium,73.93,synthetic_prototype
+Portfolio,Enterprise (500K+),High,Very High,Moderate,Moderate,Java Spring Boot + MySQL,8.68,9.03,32200,High,69.51,synthetic_prototype
+Booking System,Medium (1K-50K),Medium,High,Low,Basic,React + Node.js + MongoDB,8.08,8.27,19100,Medium,82.92,synthetic_prototype
+Healthcare,Small (<1K),Low,Very High,Low,Moderate,Django + PostgreSQL,7.63,8.03,16600,Medium,63.16,synthetic_prototype
+FinTech,Medium (1K-50K),Low,Standard,Low,Basic,Django + PostgreSQL,7.73,8.11,17100,Medium,67.61,synthetic_prototype
+Blog/CMS,Enterprise (500K+),Low,Very High,Moderate,High,Django + PostgreSQL,7.74,8.08,16200,Medium,58.52,synthetic_prototype
+Portfolio,Large (50K-500K),Low,Very High,Moderate,Basic,Python Flask + PostgreSQL,7.39,7.34,12300,Low,63.59,synthetic_prototype
+Blog/CMS,Small (<1K),High,Very High,High,Basic,Java Spring Boot + MySQL,8.61,8.89,30400,High,58.96,synthetic_prototype
+Healthcare,Large (50K-500K),High,Very High,Low,Moderate,Java Spring Boot + MySQL,8.68,8.96,29700,High,69.24,synthetic_prototype
+E-commerce,Medium (1K-50K),Medium,Standard,Moderate,High,Django + PostgreSQL,7.45,8.03,16100,Medium,69.03,synthetic_prototype
+SaaS Dashboard,Medium (1K-50K),High,Standard,Moderate,Basic,MEAN Stack,7.79,8.46,24700,High,74.8,synthetic_prototype
+E-commerce,Large (50K-500K),Low,Very High,Low,Basic,MERN Stack,8.05,8.06,19400,Medium,65.62,synthetic_prototype
+Blog/CMS,Enterprise (500K+),High,High,High,Basic,MEAN Stack,7.97,8.51,21500,High,65.47,synthetic_prototype
+Blog/CMS,Small (<1K),Medium,Standard,Low,Basic,Python Flask + PostgreSQL,7.3,7.43,11200,Low,80.43,synthetic_prototype
+Education/LMS,Enterprise (500K+),Low,Very High,High,High,Django + PostgreSQL,7.56,8.06,15900,Medium,56.78,synthetic_prototype
+Enterprise Portal,Enterprise (500K+),High,High,High,Basic,MEAN Stack,7.96,8.29,24000,High,76.3,synthetic_prototype
+FinTech,Enterprise (500K+),High,Very High,Moderate,Basic,Java Spring Boot + MySQL,8.49,9.14,30300,High,82.73,synthetic_prototype
+Portfolio,Medium (1K-50K),Low,High,High,Basic,Python Flask + PostgreSQL,7.49,7.41,11700,Low,60.64,synthetic_prototype
+SaaS Dashboard,Medium (1K-50K),Low,Very High,Moderate,Moderate,React + Node.js + MongoDB,7.96,8.17,19700,Medium,59.08,synthetic_prototype
+Blog/CMS,Large (50K-500K),Low,Standard,Low,Moderate,Python Flask + PostgreSQL,7.43,7.34,12900,Low,78.4,synthetic_prototype
+Healthcare,Large (50K-500K),Medium,Very High,Moderate,High,Django + PostgreSQL,7.48,7.91,16400,Medium,75.5,synthetic_prototype
+Booking System,Large (50K-500K),Low,High,Low,Moderate,Python Flask + PostgreSQL,7.54,7.38,12000,Low,70.26,synthetic_prototype
+Enterprise Portal,Medium (1K-50K),High,High,Low,Basic,MEAN Stack,7.77,8.53,23400,High,71.64,synthetic_prototype
+Booking System,Enterprise (500K+),Medium,High,High,Moderate,React + Node.js + MongoDB,8.08,8.36,18000,Medium,71.62,synthetic_prototype
+Blog/CMS,Enterprise (500K+),Medium,High,Low,High,Django + PostgreSQL,7.52,7.96,15700,Medium,70.68,synthetic_prototype
+Blog/CMS,Medium (1K-50K),Medium,High,Moderate,High,Django + PostgreSQL,7.65,8.09,17000,Medium,79.02,synthetic_prototype
+Healthcare,Large (50K-500K),High,Very High,Low,Moderate,Django + PostgreSQL,7.59,8.05,17200,Medium,61.76,synthetic_prototype
+Blog/CMS,Large (50K-500K),High,Standard,Low,Moderate,Django + PostgreSQL,7.58,8.12,16000,Medium,75.11,synthetic_prototype
+Education/LMS,Small (<1K),High,Very High,Low,Basic,Python Flask + PostgreSQL,7.51,7.43,11600,Low,64.49,synthetic_prototype
+Healthcare,Large (50K-500K),Medium,Standard,Moderate,High,Django + PostgreSQL,7.46,8.07,18300,Medium,83.0,synthetic_prototype
+Booking System,Enterprise (500K+),High,Standard,High,Basic,React + Node.js + MongoDB,8.19,8.3,20700,Medium,73.01,synthetic_prototype
+SaaS Dashboard,Medium (1K-50K),High,High,High,Basic,React + Node.js + MongoDB,8.19,8.17,19900,Medium,72.65,synthetic_prototype
+E-commerce,Enterprise (500K+),Low,Very High,Moderate,Moderate,MERN Stack,8.1,8.22,19200,Medium,57.44,synthetic_prototype
+Blog/CMS,Large (50K-500K),High,Very High,Moderate,Basic,MERN Stack,7.91,8.06,17300,Medium,64.17,synthetic_prototype
+Booking System,Medium (1K-50K),Low,Very High,Low,Moderate,React + Node.js + MongoDB,7.96,8.45,17900,Medium,59.37,synthetic_prototype
+Healthcare,Enterprise (500K+),Low,Very High,Low,High,Django + PostgreSQL,7.69,8.04,17700,Medium,66.43,synthetic_prototype
+SaaS Dashboard,Medium (1K-50K),Medium,Standard,High,High,Django + PostgreSQL,7.72,8.13,17900,Medium,63.91,synthetic_prototype
+Portfolio,Large (50K-500K),Low,High,Moderate,High,Python Flask + PostgreSQL,7.43,7.19,12700,Low,63.34,synthetic_prototype
+Education/LMS,Enterprise (500K+),Low,Very High,High,High,Django + PostgreSQL,7.62,8.0,17600,Medium,58.55,synthetic_prototype
+Social Media,Enterprise (500K+),Medium,Very High,Moderate,Basic,MERN Stack,7.9,8.21,18300,Medium,80.0,synthetic_prototype
+Booking System,Enterprise (500K+),Medium,High,Moderate,High,React + Node.js + MongoDB,8.1,8.16,20600,Medium,65.53,synthetic_prototype
+Enterprise Portal,Small (<1K),Low,High,Low,Basic,Python Flask + PostgreSQL,7.41,7.42,12700,Low,65.32,synthetic_prototype
+Social Media,Small (<1K),Low,Standard,Moderate,Moderate,Python Flask + PostgreSQL,7.41,7.24,11700,Low,68.13,synthetic_prototype
+E-commerce,Enterprise (500K+),High,High,Moderate,High,Java Spring Boot + MySQL,8.69,9.11,34400,High,71.79,synthetic_prototype
+E-commerce,Medium (1K-50K),Medium,Very High,Low,Basic,MERN Stack,7.93,8.27,18900,Medium,75.87,synthetic_prototype
+Blog/CMS,Small (<1K),Low,Very High,Moderate,High,Django + PostgreSQL,7.54,8.09,17800,Medium,61.6,synthetic_prototype
+E-commerce,Medium (1K-50K),Low,Very High,Moderate,Basic,MERN Stack,7.92,8.33,18000,Medium,67.97,synthetic_prototype
+FinTech,Small (<1K),Medium,Standard,Low,Basic,Django + PostgreSQL,7.66,7.96,17300,Medium,70.47,synthetic_prototype
+SaaS Dashboard,Small (<1K),High,Standard,Low,High,Django + PostgreSQL,7.65,8.04,18000,Medium,61.5,synthetic_prototype
+Blog/CMS,Small (<1K),Low,Standard,High,High,Python Flask + PostgreSQL,7.41,7.23,12600,Low,65.77,synthetic_prototype
+FinTech,Small (<1K),Low,Very High,Moderate,Basic,Python Flask + PostgreSQL,7.31,7.24,11600,Low,55.64,synthetic_prototype
+Education/LMS,Small (<1K),High,Standard,High,Basic,Django + PostgreSQL,7.52,7.98,17500,Medium,64.96,synthetic_prototype
+SaaS Dashboard,Small (<1K),Medium,Standard,High,Moderate,MEAN Stack,7.85,8.42,24400,High,70.47,synthetic_prototype
+Portfolio,Medium (1K-50K),High,Standard,Low,High,Python Flask + PostgreSQL,7.43,7.26,12900,Low,69.13,synthetic_prototype
+Healthcare,Small (<1K),Low,High,Moderate,Basic,Django + PostgreSQL,7.72,7.92,16800,Medium,67.77,synthetic_prototype
+Social Media,Large (50K-500K),High,Very High,Moderate,Basic,MERN Stack,8.15,8.28,18700,Medium,76.17,synthetic_prototype
+Booking System,Enterprise (500K+),High,Very High,Moderate,High,Java Spring Boot + MySQL,8.7,9.09,31600,High,65.97,synthetic_prototype
+Booking System,Enterprise (500K+),Medium,Standard,Moderate,High,Django + PostgreSQL,7.53,8.07,18300,Medium,64.17,synthetic_prototype
+Enterprise Portal,Enterprise (500K+),High,High,Moderate,Basic,MEAN Stack,7.84,8.31,24400,High,80.22,synthetic_prototype
+Booking System,Small (<1K),High,High,High,Moderate,React + Node.js + MongoDB,8.25,8.25,18500,Medium,67.93,synthetic_prototype
+Social Media,Small (<1K),Low,Standard,High,Basic,MERN Stack,8.05,8.3,19300,Medium,65.09,synthetic_prototype
+Social Media,Enterprise (500K+),Medium,High,Moderate,High,MERN Stack,8.01,8.33,17200,Medium,66.71,synthetic_prototype
+Blog/CMS,Enterprise (500K+),Medium,Standard,High,Moderate,Django + PostgreSQL,7.64,8.08,17400,Medium,69.32,synthetic_prototype
+Healthcare,Medium (1K-50K),Low,Standard,Low,Basic,Django + PostgreSQL,7.73,8.09,17400,Medium,74.04,synthetic_prototype
+Enterprise Portal,Large (50K-500K),High,Standard,High,Moderate,MEAN Stack,7.98,8.44,24300,High,73.34,synthetic_prototype
+Blog/CMS,Large (50K-500K),Medium,Standard,Moderate,High,Django + PostgreSQL,7.57,7.99,17300,Medium,75.08,synthetic_prototype
+Portfolio,Medium (1K-50K),Low,High,High,High,Python Flask + PostgreSQL,7.54,7.3,12200,Low,55.8,synthetic_prototype
+SaaS Dashboard,Large (50K-500K),Medium,Very High,Moderate,Basic,React + Node.js + MongoDB,8.19,8.28,18600,Medium,81.37,synthetic_prototype
+Healthcare,Large (50K-500K),Medium,Standard,Low,Moderate,Django + PostgreSQL,7.64,7.99,16300,Medium,82.42,synthetic_prototype
+Blog/CMS,Medium (1K-50K),High,Standard,Low,Basic,Python Flask + PostgreSQL,7.47,7.42,11800,Low,75.87,synthetic_prototype
+Social Media,Large (50K-500K),High,High,Low,High,MERN Stack,8.0,8.21,18500,Medium,64.01,synthetic_prototype
+Booking System,Enterprise (500K+),High,High,High,Basic,React + Node.js + MongoDB,8.06,8.35,19600,Medium,72.07,synthetic_prototype
+E-commerce,Enterprise (500K+),Medium,Very High,Moderate,Moderate,MERN Stack,8.01,8.21,17400,Medium,69.71,synthetic_prototype
+SaaS Dashboard,Large (50K-500K),High,High,Moderate,Basic,React + Node.js + MongoDB,7.99,8.42,20500,Medium,79.39,synthetic_prototype
+Healthcare,Large (50K-500K),High,High,Low,Moderate,Django + PostgreSQL,7.47,7.91,15900,Medium,72.84,synthetic_prototype
+Booking System,Small (<1K),Low,High,High,Basic,React + Node.js + MongoDB,8.23,8.36,20900,Medium,66.67,synthetic_prototype
+Blog/CMS,Small (<1K),Low,High,Low,High,Python Flask + PostgreSQL,7.35,7.18,11600,Low,70.89,synthetic_prototype
+Social Media,Medium (1K-50K),Medium,Standard,Low,Moderate,MERN Stack,7.87,8.09,17100,Medium,74.68,synthetic_prototype
+Healthcare,Medium (1K-50K),High,High,Moderate,Basic,Django + PostgreSQL,7.75,8.15,16900,Medium,68.84,synthetic_prototype
+Booking System,Enterprise (500K+),Medium,High,High,Basic,React + Node.js + MongoDB,8.16,8.26,18500,Medium,73.99,synthetic_prototype
+Enterprise Portal,Enterprise (500K+),Medium,Standard,Low,Moderate,MEAN Stack,8.03,8.26,21800,High,70.33,synthetic_prototype
+Social Media,Large (50K-500K),Low,High,Moderate,Basic,MERN Stack,8.09,8.33,19200,Medium,78.7,synthetic_prototype
+Social Media,Large (50K-500K),High,High,Moderate,Moderate,MERN Stack,8.1,8.16,17500,Medium,74.23,synthetic_prototype
+E-commerce,Enterprise (500K+),High,High,Moderate,High,Java Spring Boot + MySQL,8.73,9.05,33100,High,71.6,synthetic_prototype
+Blog/CMS,Large (50K-500K),Medium,High,Moderate,High,Django + PostgreSQL,7.5,8.03,17600,Medium,74.47,synthetic_prototype
+Portfolio,Small (<1K),Low,Very High,Moderate,Basic,Python Flask + PostgreSQL,7.26,7.27,11400,Low,67.04,synthetic_prototype
+Social Media,Large (50K-500K),Medium,High,Low,Basic,MERN Stack,8.01,8.24,19200,Medium,81.71,synthetic_prototype
+Blog/CMS,Small (<1K),High,Standard,Moderate,Basic,Python Flask + PostgreSQL,7.46,7.42,12200,Low,70.92,synthetic_prototype
+Social Media,Medium (1K-50K),Medium,High,Moderate,Moderate,MERN Stack,7.95,8.3,18100,Medium,80.04,synthetic_prototype
+Booking System,Enterprise (500K+),Medium,High,Moderate,High,React + Node.js + MongoDB,8.22,8.27,20400,Medium,64.83,synthetic_prototype
+Social Media,Enterprise (500K+),Medium,Standard,Low,Moderate,MERN Stack,8.0,8.06,18000,Medium,71.48,synthetic_prototype
+Blog/CMS,Large (50K-500K),Low,Very High,High,High,Django + PostgreSQL,7.46,8.06,16300,Medium,56.8,synthetic_prototype
+FinTech,Medium (1K-50K),Low,High,High,Basic,Django + PostgreSQL,7.59,7.91,15800,Medium,60.77,synthetic_prototype
+Healthcare,Large (50K-500K),Medium,Standard,Moderate,High,Django + PostgreSQL,7.74,8.06,16900,Medium,76.7,synthetic_prototype
+SaaS Dashboard,Enterprise (500K+),Low,Standard,High,High,Django + PostgreSQL,7.66,8.0,16000,Medium,54.64,synthetic_prototype
+Social Media,Enterprise (500K+),High,Very High,Moderate,Basic,MERN Stack,7.93,8.21,19000,Medium,71.74,synthetic_prototype
+Enterprise Portal,Small (<1K),Low,Very High,High,Basic,MERN Stack,7.91,8.07,18700,Medium,52.77,synthetic_prototype
+Education/LMS,Medium (1K-50K),High,Standard,High,High,Django + PostgreSQL,7.74,8.06,15800,Medium,74.49,synthetic_prototype
+Social Media,Small (<1K),Low,Standard,High,Moderate,MERN Stack,8.14,8.06,17300,Medium,58.33,synthetic_prototype
+Social Media,Large (50K-500K),Medium,Very High,High,Basic,React + Node.js + MongoDB,8.1,8.37,19400,Medium,77.17,synthetic_prototype
+Social Media,Medium (1K-50K),Medium,Very High,Low,Basic,MERN Stack,7.87,8.06,19000,Medium,80.87,synthetic_prototype
+Education/LMS,Medium (1K-50K),Medium,Very High,High,Basic,Django + PostgreSQL,7.69,8.09,16800,Medium,66.54,synthetic_prototype
+E-commerce,Enterprise (500K+),Medium,Very High,Moderate,Moderate,MERN Stack,8.06,8.05,17400,Medium,64.63,synthetic_prototype
+Enterprise Portal,Medium (1K-50K),Low,High,High,Basic,MERN Stack,7.87,8.07,16800,Medium,58.75,synthetic_prototype
+FinTech,Large (50K-500K),Medium,Very High,Moderate,Moderate,Django + PostgreSQL,7.56,7.85,18400,Medium,68.13,synthetic_prototype
+Portfolio,Small (<1K),Medium,High,Low,Moderate,Python Flask + PostgreSQL,7.53,7.39,12200,Low,77.93,synthetic_prototype
+E-commerce,Enterprise (500K+),High,High,Moderate,High,MEAN Stack,8.0,8.53,23900,High,70.4,synthetic_prototype
+Enterprise Portal,Small (<1K),Medium,Very High,Low,Basic,MEAN Stack,7.79,8.29,24100,High,66.0,synthetic_prototype
+Healthcare,Large (50K-500K),Low,Standard,Moderate,High,Django + PostgreSQL,7.65,7.87,15800,Medium,75.44,synthetic_prototype
+Social Media,Enterprise (500K+),Low,Very High,High,High,MERN Stack,8.07,8.09,19400,Medium,48.71,synthetic_prototype
+SaaS Dashboard,Medium (1K-50K),High,High,Moderate,Basic,React + Node.js + MongoDB,8.17,8.21,18500,Medium,76.39,synthetic_prototype
